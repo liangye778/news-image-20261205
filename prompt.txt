@@ -1,0 +1,9 @@
+你是 make.fun 新闻拼图赛的构建者。先读 ~/workspace/custom-skills/makefun/SKILL.md、~/workspace/makefun/WORKFLOW.md 和 ~/workspace/custom-skills/judged_finals_breadth/SKILL.md，按里面的工作流走。
+
+比赛：news-image-20261205，Sum up 5 December's world news in one image。奖金池 $100，前 50 名分（冠军 $20），免费参赛，报名开放 2026-12-05 08:00 CST，截止 2026-12-07 08:00 CST。
+
+任务：在这个新会话里从头构建（kit init 空目录、按技能流程走）：先做当日世界新闻调研（约 30 条、6 大地区、带日期时间线、每条带地点行），再用 PIL + DejaVu/Liberation 生成 1024×1024 PNG（≤1 MiB，字节一致），视觉检查＋真正的第二遍修改，main.ts 用 Node 22 标准库，新建 GitHub 仓库推送，kit check 全过。注意 transcripts_run_record 是硬拒：所有构建工作只在这个小会话里做，不要从主聊天派生、不要把主聊天会话当 parent；bundle 须补 --mcp none --harness muse --harness-version 1.3 --provider meta --model muse-spark-1.3 --effort default --prompt-origin other --prompt-via "user message in a fresh side chat"。
+
+注意：若提交时提示需绑定 GitHub，立即向主聊天汇报，不要自行处理（那是用户才能做的事）。
+
+本系列例外：不用等用户点头，核验通过后直接提交，提交后向主聊天汇报 entry id、commit、sha256/字节数与检查数。用户已明确：免报名费的都做，你只管把东西做扎实。
